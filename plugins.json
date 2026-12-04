@@ -1,5 +1,48 @@
 [
   {
+    "id": "com.moekoe.search-suggest",
+    "name": "搜索建议",
+    "description": "在搜索框中输入关键词时，实时显示搜索建议和热度",
+    "iconUrl": "https://raw.githubusercontent.com/AZLightXwX/MoeKoe-Music-SearchTips/1.4.0/public/icons/icon.png",
+    "version": "1.4.0",
+    "minversion": "1.7.2",
+    "status": "active",
+    "author": "AZLightXwX",
+    "repositoryUrl": "https://github.com/AZLightXwX/MoeKoe-Music-SearchTips",
+    "downloadUrl": "https://github.com/AZLightXwX/MoeKoe-Music-SearchTips/releases/download/1.4.0/MoeKoe-Music-SearchTips-v1.4.0.zip",
+    "buildRequired": true,
+    "networkAccess": true,
+    "fileAccess": false,
+    "binaryContent": false,
+    "storageAccess": true,
+    "approvedAt": "2026-12-04T06:34:32.249Z",
+    "approvedIssueNumber": 283,
+    "approvedIssueUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic-Plugins/issues/283",
+    "snapshot": {
+      "type": "release-asset",
+      "pluginId": "com.moekoe.search-suggest",
+      "pluginName": "搜索建议",
+      "pluginDescription": "在搜索框中输入关键词时，实时显示搜索建议和热度",
+      "iconPath": "public/icons/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/AZLightXwX/MoeKoe-Music-SearchTips/1.4.0/public/icons/icon.png",
+      "version": "1.4.0",
+      "minversion": "1.7.2",
+      "repository": "AZLightXwX/MoeKoe-Music-SearchTips",
+      "repositoryUrl": "https://github.com/AZLightXwX/MoeKoe-Music-SearchTips",
+      "reviewRef": "1.4.0",
+      "snapshotUrl": "https://github.com/AZLightXwX/MoeKoe-Music-SearchTips/tree/1.4.0",
+      "downloadUrl": "https://github.com/AZLightXwX/MoeKoe-Music-SearchTips/releases/download/1.4.0/MoeKoe-Music-SearchTips-v1.4.0.zip",
+      "release": {
+        "tag": "1.4.0",
+        "name": "1.4.0",
+        "publishedAt": "2026-11-16T03:24:57Z",
+        "assetName": "MoeKoe-Music-SearchTips-v1.4.0.zip",
+        "assetSize": 48215,
+        "downloadUrl": "https://github.com/AZLightXwX/MoeKoe-Music-SearchTips/releases/download/1.4.0/MoeKoe-Music-SearchTips-v1.4.0.zip"
+      }
+    }
+  },
+  {
     "id": "convenient-theme",
     "name": "convenient主题",
     "description": "仿 EchoMusic 、MoeKoeMusic Lite风格",
