@@ -1,5 +1,48 @@
 [
   {
+    "id": "wudong-visuals",
+    "name": "舞动视觉",
+    "description": "把 Mineradio 的 3D 歌词舞台与视觉控制台移植进 MoeKoe 全屏歌词页：13 种粒子预设、逐字擦除、节拍镜头、可调歌词外观。",
+    "iconUrl": "https://raw.githubusercontent.com/Yelastforbilibili/moekoe-dance-visuals/v0.1.0-alpha.1/public/icon.png",
+    "version": "0.1.0",
+    "minversion": "1.7.2",
+    "status": "active",
+    "author": "Yelastforbilibili",
+    "repositoryUrl": "https://github.com/Yelastforbilibili/moekoe-dance-visuals",
+    "downloadUrl": "https://github.com/Yelastforbilibili/moekoe-dance-visuals/releases/download/v0.1.0-alpha.1/wudong-visuals-0.1.0-alpha.zip",
+    "buildRequired": true,
+    "networkAccess": false,
+    "fileAccess": false,
+    "binaryContent": false,
+    "storageAccess": true,
+    "approvedAt": "2026-12-07T02:56:41.312Z",
+    "approvedIssueNumber": 294,
+    "approvedIssueUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic-Plugins/issues/294",
+    "snapshot": {
+      "type": "release-asset",
+      "pluginId": "wudong-visuals",
+      "pluginName": "舞动视觉",
+      "pluginDescription": "把 Mineradio 的 3D 歌词舞台与视觉控制台移植进 MoeKoe 全屏歌词页：13 种粒子预设、逐字擦除、节拍镜头、可调歌词外观。",
+      "iconPath": "public/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/Yelastforbilibili/moekoe-dance-visuals/v0.1.0-alpha.1/public/icon.png",
+      "version": "0.1.0",
+      "minversion": "1.7.2",
+      "repository": "Yelastforbilibili/moekoe-dance-visuals",
+      "repositoryUrl": "https://github.com/Yelastforbilibili/moekoe-dance-visuals",
+      "reviewRef": "v0.1.0-alpha.1",
+      "snapshotUrl": "https://github.com/Yelastforbilibili/moekoe-dance-visuals/tree/v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/Yelastforbilibili/moekoe-dance-visuals/releases/download/v0.1.0-alpha.1/wudong-visuals-0.1.0-alpha.zip",
+      "release": {
+        "tag": "v0.1.0-alpha.1",
+        "name": "舞动视觉 0.1.0 alpha",
+        "publishedAt": "2026-12-06T15:08:12Z",
+        "assetName": "wudong-visuals-0.1.0-alpha.zip",
+        "assetSize": 2038822,
+        "downloadUrl": "https://github.com/Yelastforbilibili/moekoe-dance-visuals/releases/download/v0.1.0-alpha.1/wudong-visuals-0.1.0-alpha.zip"
+      }
+    }
+  },
+  {
     "id": "offline-downloader-mac",
     "name": "离线下载器（macOS / Windows）",
     "description": "离线下载器：单曲 + 歌单批量下载；四档音质；直接写盘不弹保存框，保存目录可在弹窗内改为任意磁盘（含外接盘 / U 盘）；本地程序起不来会自动检测并引导一键修复。",
