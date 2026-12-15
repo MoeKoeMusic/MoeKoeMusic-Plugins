@@ -1,5 +1,48 @@
 [
   {
+    "id": "moekoe-rec-proxy",
+    "name": "推荐增强代理",
+    "description": "「每日推荐」/「私人好歌推荐」增强：按收藏和播放画像打分，从几千首候选池抽歌，跨天与收藏变化自动重建，15% 探索位避免只推听过的歌。由 MoeKoe 自动拉起，无需开机自启。",
+    "iconUrl": "https://raw.githubusercontent.com/DarkEggman/moekoe-rec-proxy/v1.1.1/public/icons/icon128.png",
+    "version": "1.1.1",
+    "minversion": "1.7.0",
+    "status": "active",
+    "author": "DarkEggman",
+    "repositoryUrl": "https://github.com/DarkEggman/moekoe-rec-proxy",
+    "downloadUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/releases/download/v1.1.1/moekoe-rec-proxy-1.1.1.zip",
+    "buildRequired": true,
+    "networkAccess": true,
+    "fileAccess": true,
+    "binaryContent": true,
+    "storageAccess": false,
+    "approvedAt": "2026-12-15T00:29:26.966Z",
+    "approvedIssueNumber": 313,
+    "approvedIssueUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic-Plugins/issues/313",
+    "snapshot": {
+      "type": "release-asset",
+      "pluginId": "moekoe-rec-proxy",
+      "pluginName": "推荐增强代理",
+      "pluginDescription": "「每日推荐」/「私人好歌推荐」增强：按收藏和播放画像打分，从几千首候选池抽歌，跨天与收藏变化自动重建，15% 探索位避免只推听过的歌。由 MoeKoe 自动拉起，无需开机自启。",
+      "iconPath": "public/icons/icon128.png",
+      "iconUrl": "https://raw.githubusercontent.com/DarkEggman/moekoe-rec-proxy/v1.1.1/public/icons/icon128.png",
+      "version": "1.1.1",
+      "minversion": "1.7.0",
+      "repository": "DarkEggman/moekoe-rec-proxy",
+      "repositoryUrl": "https://github.com/DarkEggman/moekoe-rec-proxy",
+      "reviewRef": "v1.1.1",
+      "snapshotUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/tree/v1.1.1",
+      "downloadUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/releases/download/v1.1.1/moekoe-rec-proxy-1.1.1.zip",
+      "release": {
+        "tag": "v1.1.1",
+        "name": "v1.1.1",
+        "publishedAt": "2026-12-14T23:34:43Z",
+        "assetName": "moekoe-rec-proxy-1.1.1.zip",
+        "assetSize": 35002197,
+        "downloadUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/releases/download/v1.1.1/moekoe-rec-proxy-1.1.1.zip"
+      }
+    }
+  },
+  {
     "id": "ai-playlist",
     "name": "AI 临时歌单",
     "description": "输入一句话，AI 理解后按歌手搜歌，生成临时歌单：点任意一首单曲播放，或整单加入队列。不建账号歌单、不写收藏。需要自己填 OpenAI 兼容 API Key。",
@@ -35,49 +78,6 @@
       "commitSha": "18ebf86000600137b315ea6ebb1ccdc095df6ea4",
       "downloadUrl": "https://github.com/DarkEggman/moekoe-ai-playlist/archive/18ebf86000600137b315ea6ebb1ccdc095df6ea4.zip",
       "release": null
-    }
-  },
-  {
-    "id": "moekoe-rec-proxy",
-    "name": "推荐增强代理",
-    "description": "「每日推荐」/「私人好歌推荐」增强：按收藏和播放画像打分，从几千首候选池抽歌，跨天与收藏变化自动重建，15% 探索位避免只推听过的歌。由 MoeKoe 自动拉起，无需开机自启。",
-    "iconUrl": "",
-    "version": "1.1.0",
-    "minversion": "1.7.0",
-    "status": "active",
-    "author": "DarkEggman",
-    "repositoryUrl": "https://github.com/DarkEggman/moekoe-rec-proxy",
-    "downloadUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/releases/download/v1.1.0/moekoe-rec-proxy-1.1.0.zip",
-    "buildRequired": true,
-    "networkAccess": true,
-    "fileAccess": true,
-    "binaryContent": true,
-    "storageAccess": false,
-    "approvedAt": "2026-12-14T23:14:23.742Z",
-    "approvedIssueNumber": 309,
-    "approvedIssueUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic-Plugins/issues/309",
-    "snapshot": {
-      "type": "release-asset",
-      "pluginId": "moekoe-rec-proxy",
-      "pluginName": "推荐增强代理",
-      "pluginDescription": "「每日推荐」/「私人好歌推荐」增强：按收藏和播放画像打分，从几千首候选池抽歌，跨天与收藏变化自动重建，15% 探索位避免只推听过的歌。由 MoeKoe 自动拉起，无需开机自启。",
-      "iconPath": "",
-      "iconUrl": "",
-      "version": "1.1.0",
-      "minversion": "1.7.0",
-      "repository": "DarkEggman/moekoe-rec-proxy",
-      "repositoryUrl": "https://github.com/DarkEggman/moekoe-rec-proxy",
-      "reviewRef": "v1.1.0",
-      "snapshotUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/tree/v1.1.0",
-      "downloadUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/releases/download/v1.1.0/moekoe-rec-proxy-1.1.0.zip",
-      "release": {
-        "tag": "v1.1.0",
-        "name": "v1.1.0",
-        "publishedAt": "2026-12-14T22:30:29Z",
-        "assetName": "moekoe-rec-proxy-1.1.0.zip",
-        "assetSize": 34969085,
-        "downloadUrl": "https://github.com/DarkEggman/moekoe-rec-proxy/releases/download/v1.1.0/moekoe-rec-proxy-1.1.0.zip"
-      }
     }
   },
   {
