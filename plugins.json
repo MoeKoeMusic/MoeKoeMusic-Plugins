@@ -1,5 +1,48 @@
 [
   {
+    "id": "blue_archive-theme",
+    "name": "蔚蓝档案主题",
+    "description": "The sky blue archive✨",
+    "iconUrl": "https://raw.githubusercontent.com/NightDreamCN/moekoe-blue_archive-theme/v0.6.0/public/assets/icon.png",
+    "version": "0.6.0",
+    "minversion": "1.6.8",
+    "status": "active",
+    "author": "LateDreamXD",
+    "repositoryUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme",
+    "downloadUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/releases/download/v0.6.0/ba-theme-v0.6.0.zip",
+    "buildRequired": true,
+    "networkAccess": false,
+    "fileAccess": false,
+    "binaryContent": false,
+    "storageAccess": true,
+    "approvedAt": "2026-12-26T15:02:24.235Z",
+    "approvedIssueNumber": 348,
+    "approvedIssueUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic-Plugins/issues/348",
+    "snapshot": {
+      "type": "release-asset",
+      "pluginId": "blue_archive-theme",
+      "pluginName": "蔚蓝档案主题",
+      "pluginDescription": "The sky blue archive✨",
+      "iconPath": "public/assets/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/NightDreamCN/moekoe-blue_archive-theme/v0.6.0/public/assets/icon.png",
+      "version": "0.6.0",
+      "minversion": "1.6.8",
+      "repository": "NightDreamCN/moekoe-blue_archive-theme",
+      "repositoryUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme",
+      "reviewRef": "v0.6.0",
+      "snapshotUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/tree/v0.6.0",
+      "downloadUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/releases/download/v0.6.0/ba-theme-v0.6.0.zip",
+      "release": {
+        "tag": "v0.6.0",
+        "name": "v0.6.0",
+        "publishedAt": "2026-12-26T14:46:50Z",
+        "assetName": "ba-theme-v0.6.0.zip",
+        "assetSize": 24416504,
+        "downloadUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/releases/download/v0.6.0/ba-theme-v0.6.0.zip"
+      }
+    }
+  },
+  {
     "id": "lyric-floating-panel",
     "name": "歌词悬浮面板",
     "description": "全屏歌词页原样搬入完整播放栏；播放列表弹层正常显示，队列歌曲改为紧凑单行并把时长放在歌名后。",
@@ -971,49 +1014,6 @@
       "commitSha": "c0425ab51fac44de6d6d171da96e64c416a9cdf7",
       "downloadUrl": "https://github.com/shenzh21/moekoe-artist-albums/archive/c0425ab51fac44de6d6d171da96e64c416a9cdf7.zip",
       "release": null
-    }
-  },
-  {
-    "id": "blue_archive-theme",
-    "name": "蔚蓝档案主题",
-    "description": "The sky blue archive✨",
-    "iconUrl": "https://raw.githubusercontent.com/NightDreamCN/moekoe-blue_archive-theme/v0.5.0/public/assets/icon.png",
-    "version": "0.5.0",
-    "minversion": "1.6.8",
-    "status": "active",
-    "author": "LateDreamXD",
-    "repositoryUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme",
-    "downloadUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/releases/download/v0.5.0/ba-theme-v0.5.0.zip",
-    "buildRequired": true,
-    "networkAccess": false,
-    "fileAccess": false,
-    "binaryContent": false,
-    "storageAccess": true,
-    "approvedAt": "2026-08-29T02:27:20.176Z",
-    "approvedIssueNumber": 186,
-    "approvedIssueUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic-Plugins/issues/186",
-    "snapshot": {
-      "type": "release-asset",
-      "pluginId": "blue_archive-theme",
-      "pluginName": "蔚蓝档案主题",
-      "pluginDescription": "The sky blue archive✨",
-      "iconPath": "public/assets/icon.png",
-      "iconUrl": "https://raw.githubusercontent.com/NightDreamCN/moekoe-blue_archive-theme/v0.5.0/public/assets/icon.png",
-      "version": "0.5.0",
-      "minversion": "1.6.8",
-      "repository": "NightDreamCN/moekoe-blue_archive-theme",
-      "repositoryUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme",
-      "reviewRef": "v0.5.0",
-      "snapshotUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/tree/v0.5.0",
-      "downloadUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/releases/download/v0.5.0/ba-theme-v0.5.0.zip",
-      "release": {
-        "tag": "v0.5.0",
-        "name": "v0.5.0",
-        "publishedAt": "2026-08-28T12:00:36Z",
-        "assetName": "ba-theme-v0.5.0.zip",
-        "assetSize": 24573218,
-        "downloadUrl": "https://github.com/NightDreamCN/moekoe-blue_archive-theme/releases/download/v0.5.0/ba-theme-v0.5.0.zip"
-      }
     }
   },
   {
